@@ -1,0 +1,70 @@
+.anomaly-section {
+  text-align: center;
+  padding: 3rem 2rem;
+  margin: 2rem;
+  background: #FFE8E8;
+  border: 5px solid #000;
+  box-shadow: 12px 12px 0 #000;
+  position: relative;
+  overflow: hidden;
+}
+
+.anomaly-section::before {
+  content: "ALERT ZONE";
+  position: absolute;
+  top: 20px;
+  right: -60px;
+  background: #FF3B3B;
+  color: #fff;
+  padding: 0.5rem 4rem;
+  transform: rotate(45deg);
+  font-weight: bold;
+  font-size: 0.9rem;
+  border: 3px solid #000;
+}
+
+.anomaly-section::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background: repeating-linear-gradient(
+    90deg,
+    #FF3B3B,
+    #FF3B3B 20px,
+    transparent 20px,
+    transparent 40px
+  );
+}
+
+.anomaly-section h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #FF3B3B;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 0 #000;
+}
+
+.anomaly-box {
+  background: #fff;
+  padding: 1.5rem;
+  border: 3px solid #000;
+  box-shadow: 4px 4px 0 #000;
+  font-size: 1.2rem;
+  font-weight: 500;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.02);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
